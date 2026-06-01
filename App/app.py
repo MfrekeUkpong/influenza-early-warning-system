@@ -350,9 +350,9 @@ with tab2:
 
 
         c3.metric(
-            "Predicted Admissions",
-            f"{prediction:.2f}"
-        )
+    "Predicted Admissions",
+    f"{round(prediction)}"
+)
 
 
         show_risk_banner(risk)
